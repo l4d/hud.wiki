@@ -11,8 +11,10 @@
  **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
 5. You will be promoted to overwrite some files, select 'yes to all'.
 6. You must now install a custom font that should be in:
-> **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\font 
-> **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\font
+
+ **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\font
+ 
+ **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\font
 
 5. You should see a `jeffrey.ttf` font file. Double click it and then click install. If you're on an older version of Windows prior to Windows 8, you will need to install it manually by copying the font file to the `C:/windows/fonts` directory.
 
