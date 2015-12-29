@@ -6,7 +6,8 @@ To view changes in game, use the console command `hud_reloadcsheme` to refresh t
 
 **Modifying the Crosshair**
 -----------------------
-@ \left 4 dead\left4dead\scripts\hudlayout.res
+@ \left 4 dead\left4dead\scripts\ [hudlayout.res](https://github.com/l4d/hud/blob/master/scripts/hudlayout.res)
+
 
 To **modify the color**, use find (ctrl+f) and type in `tut1` and click find. You should be brought to the following line of code:
 > "fgcolor_override" 		"255 255 255 255" //tut1
