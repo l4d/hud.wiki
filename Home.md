@@ -1,6 +1,6 @@
 **Installing the HUD**
 ------------------
-1. Disable and remove any existing mods to prevent possible conflicts.
+1. **Disable and remove any existing mods to prevent possible conflicts.**
 
 3. [Download](https://github.com/l4d/hud/archive/master.zip) the zip from the code tab.
 
