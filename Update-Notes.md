@@ -1,4 +1,4 @@
-**Update 1**
+**Update 1** 12/28/05
  - Removed gradients from healthbars
  - Removed healthbar backgrounds
  - Moved and stripped ammo panel
