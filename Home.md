@@ -9,7 +9,7 @@
  **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
 
  **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
-5. You will be promoted to overwrite some files, select 'yes to all'.
+5. You will be prompted to overwrite some files, select 'yes to all'.
 6. You must now install a custom font that should be in:
 
  **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\font
