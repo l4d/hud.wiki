@@ -8,7 +8,7 @@
  - Recomplied close captions
   - Stripped survivor chatter from close captions
 - Added tank music and bacteria spawn alerts to closed captions
-   - Added a two-tone color scheme to close captions, non-vital alerts will be a lighter tone of base color
+   - Added a two-tone color scheme to close captions, non-vital alerts will be a lighter tone of base color (some colors are messed up, will fix in future)
  - Added redesigned portraits, incap images, and death image
  - Uncompressed hud textures
  - Added custom item icons based on font glyphs
