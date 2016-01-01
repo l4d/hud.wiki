@@ -17,7 +17,7 @@
  **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\font
 
 7. You should see a `jeffrey.ttf` font file inside the folder. Double click it and then click install. If you're on an older version of Windows prior to Windows 8, you will need to install it manually by copying the font file to the `C:/windows/fonts` directory.
-8. Read the [modification](https://github.com/l4d/hud/wiki/Modification) wiki to customize the corrshair style, color, and size.
+8. Read the [modification](https://github.com/l4d/hud/wiki/Modification) wiki to customize the crosshair style, color, and size.
 
 **Uninstalling the HUD**
 ------------------
