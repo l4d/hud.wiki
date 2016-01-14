@@ -1,6 +1,6 @@
 **Modifying the HUD**
 ------------------
-You will need a text editor to modify the HUD.  [Notepad++](https://notepad-plus-plus.org/) is better than Windows notepad. All modifications will pertain to editing .res files. To open these files, right click the file I list, and click "open with" and then select Notepad++ or Windows Notepad if you don't want to install Notepad++.
+You will need a text editor to modify the HUD.  [Notepad++](https://notepad-plus-plus.org/) is better alternative to Windows notepad. All modifications will pertain to editing .res files. To open these files, right click the file I list, and click "open with" and then select Notepad++ or Windows Notepad if you don't want to install Notepad++.
 
 To view changes in game, use the console command `hud_reloadcsheme` to refresh the hud after you save your changes in the text editor. This will make it a lot faster to see your changes without having to relaunch the game every time you make an edit.
 
