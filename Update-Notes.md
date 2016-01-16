@@ -1,3 +1,14 @@
+**Update 2** 1/16/06
+ - Fixed local and teammate voice icons not working
+ - Added a new voice icon
+ - Fixed scoreboard clipping on flame icon
+ - Fixed take a break "idle" label positioning on teammate panels
+ - Added item pickup icons to match the font glyph icons
+ - Fixed hud animations for item pickups to correlate the new item positioning on the local panel
+ - Removed spectator crosshair from healthpack, specmode, pills, etc
+ - Removed inner ring crosshair from the infected crosshair, ability timer cross remains
+ - Put the closed captions mod back to default state, will be given an individual repo at a later point when I finish it properly
+
 **Update 1** 12/28/05
  - Removed gradients from healthbars
  - Removed healthbar backgrounds
