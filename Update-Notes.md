@@ -1,4 +1,7 @@
 **Update 2** 1/16/06
+
+**You must reinstall the font after download the newest source!**
+
  - Fixed local and teammate voice icons not working
  - Added a new voice icon
  - Fixed scoreboard clipping on flame icon
