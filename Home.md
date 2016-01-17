@@ -2,7 +2,7 @@
 ------------------
 1. **Disable and remove any existing mods to prevent possible conflicts.**
 
-3. [Download](https://github.com/l4d/hud/archive/master.zip) the zip already if you haven't.
+3. [Download](https://github.com/l4d/hud/archive/master.zip) the zip if you haven't already.
 
 4. Extract the contents that are inside of the `hud-master` folder to your Left 4 Dead directory:  
    
