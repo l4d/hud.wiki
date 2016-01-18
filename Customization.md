@@ -12,17 +12,17 @@ To view changes in game, use the console command `hud_reloadcsheme` to refresh t
 To **modify the color**, use find (ctrl+f) and type in `tut1` and click find. You should be brought to the following line of code:
 > "fgcolor_override" 		"255 255 255 255" //tut1
 
- This is an [RGBA](https://en.wikipedia.org/wiki/RGBA_color_space) value and will modify the color of the the crosshair. So if you want something like red, you would do: 
+ This is an [RGBA](https://en.wikipedia.org/wiki/RGBA_color_space) value and will modify the color and transparency of the the crosshair. So if you want something like a solid red, you would do: 
  > "fgcolor_override" 		"255 0 0 255" //tut1
 
 To **modify the size**, use find (ctrl+f) and type in `tut2` and click find. You should be brought to the following line of code:
-> "font"					"xhair16" //tut2
+> "font"					"xhair10" //tut2
 
-You have the option of 20 different sizes and can change it by modifying the `xhair16` value from `xhair1` through `xhair20`. So if you want to make the crosshair bigger from default, you would do:
+You have the option of 20 different sizes and can change it by modifying the `xhair10` value to `xhair1` through `xhair20`. So if you want to make the crosshair bigger from default, you would do:
 > "font"					"xhair18" //tut2
 
 To **modify the style**, use find (ctrl+f) and type in tut3 and click find. You should be brought to the following line of code:
-> "labeltext"				"4" //tut3
+> "labeltext"				"1" //tut3
 
 Now pick your style from this [image](https://drive.google.com/file/d/0B15LgQ1PwzQpWEIzeGVCcUlPMUU/view?usp=sharing) and change the value to the one from the image. For instance if you want to pick the + that is listed as 2 on the image, you would change the value to the following:
 > "labeltext"				"2" //tut3
