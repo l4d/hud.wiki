@@ -5,7 +5,7 @@
  - Fixed local and teammate voice icons not working
  - Added a new voice icon
  - Fixed scoreboard clipping on flame icon
- - Fixed "take a break" displays "idle" status
+ - Fixed "take a break" "idle" status position
  - Added item pickup icons to match the font glyph icons
  - Fixed hud animations for item pickups to correlate the new item positioning on the local panel
  - Removed spectator crosshair from healthpack, specmode, pills, etc
