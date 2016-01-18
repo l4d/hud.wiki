@@ -24,10 +24,10 @@ You have the option of 20 different sizes and can change it by modifying the `xh
 To **modify the style**, use find (ctrl+f) and type in tut3 and click find. You should be brought to the following line of code:
 > "labeltext"				"1" //tut3
 
-Now pick your style from this [image](https://drive.google.com/file/d/0B15LgQ1PwzQpWEIzeGVCcUlPMUU/view?usp=sharing) and change the value to the one from the image. For instance if you want to pick the + that is listed as 2 on the image, you would change the value to the following:
+Now pick your style from this [image](https://drive.google.com/file/d/0B15LgQ1PwzQpWEIzeGVCcUlPMUU/view?usp=sharing) and change the value to the one from the image. For instance if you want to pick the + that is listed as 2 on the image, you would change the value to the following:g
 > "labeltext"				"2" //tut3
 
-You can also choose to leave the default crosshair on, or turn it off using `cl_crosshair_alpha 0`.
+You can also choose to leave the default L4D crosshair on, or turn it off using `cl_crosshair_alpha 0`.
 
 ----------
 
