@@ -12,9 +12,9 @@
 5. You will be prompted to overwrite some files, select 'yes to all'.
 6. You must now install a custom font that should be located in:
 
- **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\font
+ **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\font
  
- **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\font
+ **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\font
 
 7. You should see a `jeffrey.ttf` font file inside the folder. Double click it and then click install. If you're on an older version of Windows prior to Windows 8, you will need to install it manually by copying the font file to the `C:/windows/fonts` directory.
 8. Read the [customization](https://github.com/l4d/hud/wiki/Customization) wiki to [customize](https://drive.google.com/file/d/0B15LgQ1PwzQpWEIzeGVCcUlPMUU/view?pref=2&pli=1) the crosshair style, color, and size.
