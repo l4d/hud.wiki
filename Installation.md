@@ -6,9 +6,9 @@
 
 4. Extract the contents that are inside of the `hud-master` folder to your Left 4 Dead directory:  
    
- **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
+ **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
 
- **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
+ **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
 5. You will be prompted to overwrite some files, select 'yes to all'.
 6. You must now install a custom font that should be located in:
 
