@@ -3,7 +3,7 @@
 **You must reinstall the font after downloading the newest source!**
 
 - Added new crosshairs by request
-- Added 20 font size, you can now use xhair1 - xhair40
+- Added 20 font sizes, you can now use xhair1 - xhair40
 
 **Update 2** 1/16/06
 
