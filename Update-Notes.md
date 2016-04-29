@@ -1,6 +1,11 @@
-**Update 2** 1/16/06
+**Update 3** 4/29/06
 
 **You must reinstall the font after downloading the newest source!**
+
+- Added new crosshairs by request
+- Added 20 font size, you can now use xhair1 - xhair40
+
+**Update 2** 1/16/06
 
  - Fixed local and teammate voice icons not working
  - Added a new voice icon
