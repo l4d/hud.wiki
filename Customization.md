@@ -12,7 +12,7 @@ To view changes in game, use the console command `hud_reloadcsheme` to refresh t
 To **modify the color**, use find (ctrl+f) and type in `tut1` and click find. You should be brought to the following line of code:
 > "fgcolor_override" 		"255 255 255 255" //tut1
 
- This is an [RGBA](https://en.wikipedia.org/wiki/RGBA_color_space) value and will modify the color and transparency of the the crosshair. So if you want something like a solid red, you would do: 
+ This is a [RGBA](https://en.wikipedia.org/wiki/RGBA_color_space) value and will modify the color and transparency of the the crosshair. So if you want something like a solid red, you would do: 
  > "fgcolor_override" 		"255 0 0 255" //tut1
 
 To **modify the size**, use find (ctrl+f) and type in `tut2` and click find. You should be brought to the following line of code:
