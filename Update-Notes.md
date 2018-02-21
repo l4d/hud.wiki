@@ -1,11 +1,11 @@
-**Update 3** 4/29/06
+**Update 3** 4/29/16
 
 **You must reinstall the font after downloading the newest source!**
 
 - Added new crosshairs by request
 - Added 20 font sizes, you can now use xhair1 - xhair40
 
-**Update 2** 1/16/06
+**Update 2** 1/16/16
 
  - Fixed local and teammate voice icons not working
  - Added a new voice icon
@@ -17,7 +17,7 @@
  - Removed inner ring crosshair from the infected crosshair, ability timer cross remains
  - Put the closed captions mod back to default state, will be given an individual repo at a later point when I finish it properly
 
-**Update 1** 12/28/05
+**Update 1** 12/28/15
  - Removed gradients from healthbars
  - Removed healthbar backgrounds
  - Moved and stripped ammo panel
